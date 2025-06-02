@@ -270,5 +270,5 @@ ProConnect](https://partenaires.proconnect.gouv.fr/docs/fournisseur-service/iden
 
 ## Autres points importants
 
-- n'oubliez pas de [déconnecter vos utilisateurs correctement](./Déconnexion.md)
-- vous pouvez [configurer les informations demandées à ProConnect](<./Informations-supplémentaires-(scope).md>)
+- n'oubliez pas de [déconnecter vos utilisateurs correctement](./Déconnexion)
+- vous pouvez [configurer les informations demandées à ProConnect](./Informations-supplémentaires-(scope))
