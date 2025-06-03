@@ -1,5 +1,3 @@
-# Informations supplémentaires (scope)
-
 Le protocole OIDC définit le concept de `scope` qui, pour simplifier, permet de
 demander plusieurs jeux d'informations sur votre utilisateur en les combinant
 dans l'attribut scope avec des espaces : `scope="name email telephone

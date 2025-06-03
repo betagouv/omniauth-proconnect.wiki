@@ -1,5 +1,3 @@
-# Déconnexion
-
 La déconnexion d'un utilisateur est légèrement plus complexe à travers un
 fournisseur OIDC : une fois que l'utilisateur clique "Déconnexion", vous devez
 aussi le déconnecter du côté de ProConnect sinon vous créez une situation

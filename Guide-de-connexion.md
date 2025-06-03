@@ -1,5 +1,3 @@
-# Intégration complète de ProConnect dans votre application
-
 Ce manuel vous guidera dans l'installation et l'utilisation de ProConnect (PC)
 dans votre application avec cette librairie qui fournit une stratégie OmniAuth
 adaptée.
