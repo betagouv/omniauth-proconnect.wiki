@@ -201,9 +201,7 @@ distinguer.
 
 Retournez sur [l'espace partenaires de
 ProConnect](https://partenaires.proconnect.gouv.fr/) et renseignez votre URL de
-retour qui s'appelle "URL de connexion" à l'écriture de ces lignes, ce qui ne
-veut pas dire grand chose dans le cadre d'un flot OIDC, mais en attendant ce
-sera quand même : `http://localhost:3000/auth/proconnect/callback`.
+redirection, dans notre cas : `http://localhost:3000/auth/proconnect/callback`.
 
 ### Récupération du domaine ProConnect
 
@@ -251,7 +249,9 @@ qui déclenche la stratégie ProConnect en effectuant un `POST` sur
 `/auth/proconnect`.
 
 À terme, intégrez-le comme le veut [la documentation du bouton
-ProConnect](https://partenaires.proconnect.gouv.fr/docs/fournisseur-service/bouton_proconnect),
+ProConnect](https://partenaires.proconnect.gouv.fr/docs/fournisseur-service/bouton_proconnect)
+(si vous utilisez déjà `dsfr-view-components` [le bouton ProConnect est
+disponible](https://betagouv.github.io/dsfr-view-components/components/proconnect_button/))
 et en attendant :
 
 ```html
