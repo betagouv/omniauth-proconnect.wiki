@@ -10,7 +10,11 @@ déconnecter après quoi il est renvoyé sur une URL précise côté client, la
 fameuse `post_logout_redirect_uri` qui indique "l'utilisateur s'est bien
 déconnecté côté FI, à vous".
 
-Une implémentation minimale ressemblerait à ça :
+Commencez par [renseignez votre URL de déconnexion sur l'Espace Partenaires de
+ProConnect](https://partenaires.proconnect.gouv.fr/apps), qui dans ce guide sera
+`http://localhost:3000/auth/proconnect/logged_out`.
+
+Ensuite, une implémentation minimale ressemblerait à ça :
 
 ```diff
 --- config/initializers/omniauth.rb
